@@ -1,0 +1,7 @@
+{
+  "name": "FitFocus - Dein smarter Kalorien-Begleiter",
+  "description": "Eine hochgradig personalisierte Kalorienzähl-App mit KI-Unterstützung für präzises Tracking und individuelle Zielsetzung.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
