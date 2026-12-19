@@ -1,20 +1,58 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# FitFocus
 
-# Run and deploy your AI Studio app
+A smart calorie companion web app. Track your meals and daily calorie intake, with AI-powered food analysis via the Google Gemini API.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/drive/1XQtXPOeR_examFoOgpgiZM8ooCx7cl4A
+- Log meals and keep an eye on your daily calorie budget
+- AI-assisted food analysis powered by Google Gemini
+- Charts and progress visualization with Recharts
+- Data stored locally in the browser — no account needed
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- React 19 + TypeScript
+- Vite
+- Google Gemini API (`@google/genai`)
+- Recharts
+- Lucide icons
 
+## Getting Started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Prerequisites
+
+- Node.js
+- A Google Gemini API key ([get one here](https://aistudio.google.com/apikey))
+
+### Installation
+
+```bash
+git clone https://github.com/Samy0206/FitFocus.git
+cd FitFocus
+npm install
+```
+
+Create a `.env.local` file in the project root and add your Gemini API key:
+
+```
+GEMINI_API_KEY=your_api_key_here
+```
+
+### Run locally
+
+```bash
+npm run dev
+```
+
+The app runs at http://localhost:3000.
+
+### Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
